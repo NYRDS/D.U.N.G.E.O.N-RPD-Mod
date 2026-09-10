@@ -32,18 +32,18 @@ end
             equipable     = "weapon"
         }
     end,
-  
+
 activate = function(self, item, hero)
-    
+
     end,
-    
+
     blockSlot = function(self, item, hero)
      return "LEFT_HAND"
     end,
-    
+
 deactivate = function(self, item, hero)
  end,
- 
+
 actions = function(self, item, hero)
 local Weapon = storage.gameGet(weapon) or {}
 if Weapon.bullets ~= nil then

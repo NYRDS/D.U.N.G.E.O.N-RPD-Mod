@@ -41,18 +41,18 @@ end
             equipable     = "weapon"
         }
     end,
-  
+
 activate = function(self, item, hero)
- 
+
     end,
-    
+
     blockSlot = function(self, item, hero)
      return "LEFT_HAND"
     end,
-    
+
 deactivate = function(self, item, hero)
  end,
- 
+
 actions = function(self, item, hero)
 local Weapon = storage.gameGet(weapon) or {}
 if Weapon.bullets ~= nil then
@@ -179,7 +179,7 @@ local Weapon = storage.gameGet(weapon) or {}
     enemy:getSprite():showStatus(0xffff00,"промах")
     end
  end
- 
+
  if enemy2 and enemy2~= RPD.Dungeon.hero then
   if math.random(0,maxCh)>=missCh2 then
     enemy2:damage(math.random((minDmg+(3*thisItem:level())-enemy2:dr())/dmgCof,(maxDmg+(3*thisItem:level())-enemy2:dr())/dmgCof), thisItem:getUser())
@@ -187,7 +187,7 @@ local Weapon = storage.gameGet(weapon) or {}
     enemy2:getSprite():showStatus(0xffff00,"промах")
     end
  end
- 
+
  if enemy3 and enemy3~= RPD.Dungeon.hero then
   if math.random(0,maxCh)>=missCh3 then
     enemy3:damage(math.random((minDmg+(3*thisItem:level())-enemy3:dr())/dmgCof,(maxDmg+(3*thisItem:level())-enemy3:dr())/dmgCof), thisItem:getUser())
