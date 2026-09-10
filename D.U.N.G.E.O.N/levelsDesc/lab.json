@@ -15,7 +15,7 @@
 "items":[
 {"kind":"PotionOfHealing"},
 {"kind":"PotionOfStrength"},
-{"kind":"WandOfLightning","level":3"},
+{"kind":"WandOfLightning","level":3},
 {"kind":"Codex", "text":"CodexLab1"},
 {"kind":"IronKey","levelId":"ATP","depth":6}
 
