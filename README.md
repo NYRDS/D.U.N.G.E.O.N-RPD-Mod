@@ -16,7 +16,7 @@ Author: Naркодил (2022). Mirrored and maintained here by NYRDS.
 
 ```bash
 bash ../../mod_compat_sweep.sh                # boot + construct all kinds
-TARGETS=d_u_n_g_e_o_n bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
+TARGETS=D_U_N_G_E_O_N bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
 ```
 
 ## Directory structure (under `D.U.N.G.E.O.N/`)
